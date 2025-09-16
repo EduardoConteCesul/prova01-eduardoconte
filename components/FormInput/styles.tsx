@@ -11,6 +11,10 @@ export const styles = StyleSheet.create({
     backgroundColor: "#F2F2F2",
     borderTopLeftRadius: 5,
     borderBottomLeftRadius: 5,
+    paddingLeft: 16,
+    fontWeight: 400,
+    color: "#808080",
+    lineHeight: 19.2
   },
   button: {
     width: 51,
